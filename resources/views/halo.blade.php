@@ -1,0 +1,1 @@
+<h1>Cinta boleh saja mati, Tapi rangga punya jalan sendiri!</h1>
